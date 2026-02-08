@@ -1,5 +1,5 @@
 # HP 620LX
-The HP 620LX was a handheld PC from 1998. It has a 256-colour 640x240 display.
+The HP 620LX was a handheld PC from 1998. It has a 256-colour 640x240 display. The display bezel dimensions are 170mm x 65mm.
   
 **This is still a work in progress.**
 
