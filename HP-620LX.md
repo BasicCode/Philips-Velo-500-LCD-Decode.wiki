@@ -23,7 +23,7 @@ The Display connects to the motherboard with a single-sided 40-pin 0.5mm pitch F
 | 11 |  |
 | 12 |  |
 | 13 |  |
-| 14 | Touch n |
+| 14 | Touch ? |
 | 15 | Touch ? |
 | 16 |  |
 | 17 | Touch ? |
